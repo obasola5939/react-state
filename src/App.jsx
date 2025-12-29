@@ -1,8 +1,12 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+// import reactLogo from './assets/react.svg'
+// import viteLogo from '/vite.svg'
+
+
 import React, { Component } from 'react';
+import './App.css'
+
+
 
 
 class App extends Component {
@@ -12,9 +16,9 @@ class App extends Component {
     // Initialize state
     this.state = {
       person: {
-        fullName: "John Doe",
+        fullName: "Obafemi Olusola",
         bio: "I'm a passionate software developer with 5 years of experience in React and Node.js. I love creating beautiful, functional applications.",
-        imgSrc: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80",
+        imgSrc: "myphoto",
         profession: "Senior Software Developer"
       },
       shows: false,
